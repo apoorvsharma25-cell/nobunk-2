@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "609885948973",
+    "firebase_url": "https://nobunk-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "nobunk",
+    "storage_bucket": "nobunk.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609885948973:android:75373ebd7914328eb4fca4",
+        "android_client_info": {
+          "package_name": "com.example.nobunk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "609885948973-b997i59ma0dj8nnl4283v36g4db8bkjd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nobunk",
+            "certificate_hash": "e4f1857bed087bd24c88b439315e44f1195f1623"
+          }
+        },
+        {
+          "client_id": "609885948973-2k3c1j4gjaud6fb2q76jnl42mo542fje.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_EqvjmNTMkryNCud4lmtTyBMtwItvhnM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "609885948973-2k3c1j4gjaud6fb2q76jnl42mo542fje.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
